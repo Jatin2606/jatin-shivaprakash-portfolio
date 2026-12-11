@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Jatin Shivaprakash is a backend software engineer building reliable APIs, geospatial systems, and data-intensive products."
+    />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f3f5f7" />
+    <title>Jatin Shivaprakash | Backend Software Engineer</title>
+    <link rel="preload" href="hero-systems.jpg" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Jatin Shivaprakash",
+        "jobTitle": "Backend Software Engineer",
+        "email": "mailto:jatin.shivaprk@gmail.com",
+        "telephone": "+91 6364323737",
+        "url": "https://github.com/Jatin2606",
+        "sameAs": ["https://github.com/Jatin2606"],
+        "alumniOf": [
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "University of Florida"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "name": "SRM Institute of Science and Technology"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header" data-header>
+      <div class="nav-shell">
+        <a class="wordmark" href="#top" aria-label="Jatin Shivaprakash, home">Jatin S.</a>
+
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          Menu
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+          <a href="#work">Work</a>
+          <a href="#experience">Experience</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+          <button class="theme-toggle" type="button" aria-label="Switch color theme">
+            <span data-theme-label>Dark</span>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Backend software engineer</p>
+          <h1 id="hero-title">Systems that hold up.</h1>
+          <p class="hero-intro">I build reliable APIs and data systems for products used in the real world.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">Work</a>
+            <a class="button button-secondary" href="#contact">Contact</a>
+          </div>
+        </div>
+
+        <figure class="hero-visual">
+          <img
+            src="hero-systems.jpg"
+            alt="Abstract terrain connected by precise data routes"
+            width="1800"
+            height="1012"
+            fetchpriority="high"
+          />
+        </figure>
+      </section>
+
+      <section class="impact" aria-label="Selected outcomes">
+        <div class="impact-item reveal">
+          <strong>~50%</strong>
+          <span>better SnapperGPS battery and storage utilization</span>
+        </div>
+        <div class="impact-item reveal">
+          <strong>40,000+</strong>
+          <span>production requests supported each day</span>
+        </div>
+        <div class="impact-item reveal">
+          <strong>340 req/s</strong>
+          <span>benchmarked on a concurrency-safe ledger</span>
+        </div>
+        <div class="impact-item reveal">
+          <strong>3.9 / 4.0</strong>
+          <span>graduate GPA at the University of Florida</span>
+        </div>
+      </section>
+
+      <section class="case-study section-shell" aria-labelledby="snapper-title">
+        <div class="case-image reveal anchor-target" id="work">
+          <img
+            src="snapper-gps.jpg"
+            alt="Field GPS equipment prepared on a conservation lab workbench"
+            width="1600"
+            height="1067"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="case-copy reveal">
+          <p class="section-kicker">SnapperGPS</p>
+          <h2 id="snapper-title">Field systems, optimized from device to browser.</h2>
+          <p>
+            At the University of Florida, I build the backend services and tools that make wildlife GPS deployments easier to configure and operate.
+          </p>
+
+          <div class="case-points">
+            <article>
+              <h3>Smarter scheduling</h3>
+              <p>Implemented a Node.js scheduling service that improved battery life and storage utilization by about 50%.</p>
+            </article>
+            <article>
+              <h3>BRD optimization tool</h3>
+              <p>Built a BRD optimization tool to compare configuration tradeoffs and recommend more efficient device settings.</p>
+            </article>
+            <article>
+              <h3>Web configuration</h3>
+              <p>Developed a website for teams to apply optimized settings, configure deployments, and manage device operations.</p>
+            </article>
+            <article>
+              <h3>Device reliability</h3>
+              <p>Designed REST APIs and maintained communication between the backend and embedded GPS firmware.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects section-shell" aria-labelledby="projects-title">
+        <header class="section-heading reveal">
+          <h2 id="projects-title">Selected systems work</h2>
+          <p>Backend engineering across payments, geospatial search, mobile products, and machine learning.</p>
+        </header>
+
+        <div class="project-layout">
+          <article class="project-feature reveal">
+            <img
+              src="ledger-flow.jpg"
+              alt="Parallel metal channels representing balanced transaction flows"
+              width="1600"
+              height="900"
+              loading="lazy"
+            />
+            <div class="project-feature-copy">
+              <div>
+                <span class="project-type">FastAPI / PostgreSQL / Docker</span>
+                <h3>LedgerFlow</h3>
+              </div>
+              <p>
+                A double-entry payment ledger with row-level locking and idempotency support, benchmarked at 340 req/s with 56 ms p99 latency.
+              </p>
+            </div>
+          </article>
+
+          <div class="project-stack">
+            <article class="project-card reveal">
+              <span class="project-type">Go / React / NLP</span>
+              <h3>Housing platform</h3>
+              <p>
+                A full-stack housing and roommate product for 1,000+ users, with Google Maps, personalized filters, and NLP property summaries.
+              </p>
+              <strong>40% better search precision</strong>
+            </article>
+
+            <article class="project-card project-card-tinted reveal">
+              <span class="project-type">Flutter / FastAPI / PostGIS</span>
+              <h3>Community food access</h3>
+              <p>
+                A production mobile platform for 200+ users and 120 providers, backed by geospatial search and grounded RAG recommendations.
+              </p>
+              <strong>iOS and Android</strong>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="experience section-shell" aria-labelledby="experience-title">
+        <header class="section-heading reveal anchor-target" id="experience">
+          <h2 id="experience-title">Experience</h2>
+          <p>Production work shaped by reliability, measurable outcomes, and close collaboration across software layers.</p>
+        </header>
+
+        <div class="experience-list">
+          <article class="experience-row reveal">
+            <div>
+              <h3>Backend Software Engineer</h3>
+              <p>Wildlife Ecology and Conservation Department, University of Florida</p>
+            </div>
+            <p class="experience-date">Jul. 2026 - Present</p>
+            <p class="experience-summary">Node.js services, GPS configuration APIs, BRD optimization, web tooling, and embedded firmware communication.</p>
+          </article>
+
+          <article class="experience-row reveal">
+            <div>
+              <h3>Software Engineer</h3>
+              <p>University of Florida</p>
+            </div>
+            <p class="experience-date">Jan. 2026 - Apr. 2026</p>
+            <p class="experience-summary">Flutter, FastAPI, PostgreSQL, PostGIS, pgvector, RAG, AWS, and Supabase for a production community platform.</p>
+          </article>
+
+          <article class="experience-row reveal">
+            <div>
+              <h3>Software Engineer</h3>
+              <p>Axisxi</p>
+            </div>
+            <p class="experience-date">Jun. 2023 - Jul. 2024</p>
+            <p class="experience-summary">Django REST APIs, MySQL tuning, Redis caching, testing, Docker, and CI/CD for systems serving 3,000+ users.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="skills section-shell" aria-labelledby="skills-title">
+        <div class="skills-intro reveal anchor-target" id="skills">
+          <h2 id="skills-title">A backend core, with full-stack range.</h2>
+          <p>I work from data modeling and APIs through deployment, product integration, and performance testing.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-group reveal">
+            <h3>Languages</h3>
+            <p>Python, SQL, Go, JavaScript, TypeScript, Java, C++, Pony</p>
+          </article>
+          <article class="skill-group reveal">
+            <h3>Backend</h3>
+            <p>FastAPI, Django REST Framework, SQLAlchemy, Spring Boot, REST APIs</p>
+          </article>
+          <article class="skill-group reveal">
+            <h3>Data</h3>
+            <p>PostgreSQL, MySQL, MongoDB, Redis, PostGIS, pgvector</p>
+          </article>
+          <article class="skill-group reveal">
+            <h3>Cloud and delivery</h3>
+            <p>AWS, Supabase, Docker, Vercel, Render, Git, CI/CD, Locust</p>
+          </article>
+          <article class="skill-group reveal">
+            <h3>Product and AI</h3>
+            <p>React, Flutter, LangChain, RAG, NLP, machine learning</p>
+          </article>
+          <article class="skill-group reveal">
+            <h3>Systems</h3>
+            <p>Distributed systems, concurrency control, geospatial search, caching</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="education section-shell" aria-labelledby="education-title">
+        <h2 id="education-title" class="reveal">Education</h2>
+        <div class="education-grid">
+          <article class="education-item reveal">
+            <p>University of Florida</p>
+            <h3>M.S. in Computer Science</h3>
+            <span>3.9 / 4.0 GPA, 2024 - 2026</span>
+          </article>
+          <article class="education-item reveal">
+            <p>SRM Institute of Science and Technology</p>
+            <h3>B.Tech in Computer Science</h3>
+            <span>Big Data Analytics, 8.55 / 10.0 GPA, 2020 - 2024</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact section-shell" aria-labelledby="contact-title">
+        <div class="contact-copy reveal anchor-target" id="contact">
+          <h2 id="contact-title">Let’s build a system people can rely on.</h2>
+          <p>I’m open to backend and software engineering opportunities.</p>
+        </div>
+
+        <div class="contact-links reveal">
+          <a href="mailto:jatin.shivaprk@gmail.com">
+            <span>Email</span>
+            <strong>jatin.shivaprk@gmail.com</strong>
+          </a>
+          <a href="tel:+916364323737">
+            <span>Phone</span>
+            <strong>+91 6364323737</strong>
+          </a>
+          <a href="https://github.com/Jatin2606" target="_blank" rel="noreferrer">
+            <span>GitHub</span>
+            <strong>Jatin2606</strong>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Jatin Shivaprakash</p>
+      <p>Backend software engineer</p>
+      <p>&copy; <span data-year>2026</span></p>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
